@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My First Page</title>
+</head>
+<body>
+    <h1>Welcome to HTML</h1>
+    <p>This is my first webpage.</p>
+    <p align="right">This paragraph is aligned right.</p>
+    <h1>Heading One</h1>
+<h2>Heading Two</h2>
+<h3>Heading Three</h3>
+<h4>Heading Four</h4>
+<h5>Heading Five</h5>
+<h6>Heading Six</h6>
+<p><b>Bold text</b></p>
+
+<p><strong>Important text</strong></p>
+
+<p><i>Italic text</i></p>
+
+<p><em>Emphasized text</em></p>
+
+<p><u>Underlined text</u></p>
+
+<p><mark>Highlighted text</mark></p>
+<p>
+    I am learning
+    <abbr title="HyperText Markup Language">HTML</abbr>.
+</p>
+<p><ins>Inserted text</ins></p>
+
+<p><del>Deleted text</del></p>
+
+<p><s>Strikethrough text</s></p>
+<p>Mathematics: x<sup>2</sup></p>
+
+<p>Chemistry: H<sub>2</sub>O</p>
+<p>Normal text</p>
+
+<p><small>Small text</small></p>
+<p style="font-size: 25px; color: red; font-family: Arial;">
+    This is formatted text.
+</p>
+<p style="text-align: left;">Left aligned</p>
+
+<p style="text-align: center;">Center aligned</p>
+
+<p style="text-align: right;">Right aligned</p>
+<p>This is the first paragraph.</p>
+
+<p>This is the second paragraph.</p>
+
+First line<br>
+Second line
+
+<hr>
+<ol type="i" start="3">
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+</ol>
+<ul>
+    <li>Apple</li>
+    <li>Orange</li>
+    <li>Mango</li>
+</ul>
+<dl>
+    <dt>HTML</dt>
+    <dd>HyperText Markup Language</dd>
+
+    <dt>CSS</dt>
+    <dd>Cascading Style Sheets</dd>
+</dl>
+<a href="https://www.google.com" target="_blank">
+    Open Google
+</a>
+<a href="mailto:student@example.com">
+    Send Email
+</a>
+<a href="tel:+251911111111">
+    Call Us
+</a>
+<a href="https://www.google.com">
+    <img src="C:\Users\hp\Desktop\stud\index.html\photo_2026-11-30_03-36-43.jpg" alt="Google Logo" width="100">
+</a>
+<img src="C:\Users\hp\Desktop\stud\index.html\photo_2026-11-30_03-37-58.jpg" alt="Student Image" width="300" height="200">
+<table border="1" cellpadding="10" cellspacing="5">
+    <caption>Student Grades</caption>
+    <tr>
+        <th>Name</th>
+        <th>Department</th>
+    </tr>
+
+    <tr>
+        <td>Alemnew</td>
+        <td>Computer Science</td>
+    </tr>
+
+    <tr>
+        <td>Meron</td>
+        <td>Information Technology</td>
+    </tr>
+</table>
+<frameset cols="30%,70%">
+    <frame src="b.html">
+    <frame src="index.html/Chapter-3 UML.pdf">
+</frameset>
+<iframe
+    src="C:\Users\hp\Desktop\stud\index.html\Chapter-3 UML.pdf"
+    width="600"
+    height="300"
+    title="Example Website">
+</iframe>
+
+
+    <h1>Student Registration Form</h1>
+
+    <!-- HTML Form -->
+    <form action="process.php" method="post">
+
+        <!-- Text Input -->
+        <label for="name">Student Name:</label>
+        <input type="text" id="name" name="studentname"
+               placeholder="Enter your name"
+               required>
+        <br><br>
+
+        <!-- Student ID -->
+        <label for="id">Student ID:</label>
+        <input type="text" id="id" name="studentid"
+               placeholder="Enter your ID"
+               required>
+        <br><br>
+
+        <!-- Password Input -->
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+        <br><br>
+
+        <!-- Textarea -->
+        <label for="description">Description:</label>
+        <br>
+        <textarea id="description" name="description"
+                  rows="5" cols="40">
+        </textarea>
+        <br><br>
+
+        <!-- Checkbox -->
+        <p>Select Subjects:</p>
+        <input type="checkbox" name="subject" value="HTML">
+        HTML
+
+        <input type="checkbox" name="subject" value="CSS">
+        CSS
+
+        <input type="checkbox" name="subject" value="Java">
+        Java
+        <br><br>
+
+        <!-- Radio Button -->
+        <p>Gender:</p>
+        <input type="radio" name="gender" value="Male">
+        Male
+
+        <input type="radio" name="gender" value="Female">
+        Female
+        <br><br>
+
+        <!-- Select Box / Dropdown -->
+        <label for="department">Department:</label>
+
+        <select id="department" name="department">
+            <option value="CS" selected>
+                Computer Science
+            </option>
+
+            <option value="IT">
+                Information Technology
+            </option>
+        </select>
+        <br><br>
+
+        <!-- File Upload -->
+        <label for="file">Upload Image:</label>
+        <input type="file" id="file" name="fileupload"
+               accept="image/*">
+        <br><br>
+
+        <!-- Hidden Input -->
+        <input type="hidden" name="page" value="10">
+
+        <!-- Submit Button -->
+        <input type="submit" value="Submit">
+
+        <!-- Reset Button -->
+        <input type="reset" value="Reset">
+
+        <!-- Normal Button -->
+        <input type="button" value="OK">
+
+    </form>
+
+</body>
+</html>
+<embed src="index.html/Chapter-3 UML.pdf"
+       width="500"
+       height="300">
+<video width="400" controls>
+    <source src="video.mp4" type="video/mp4">
+
+    Your browser does not support video.
+</video>
+<audio controls>
+    <source src="music.mp3" type="audio/mpeg">
+
+    Your browser does not support audio.
+</audio>
+<bgsound src="music.mid"></bgsound>
+<h2>SVG Graphics</h2>
+
+    <svg width="400" height="300">
+
+        <!-- Rectangle -->
+        <rect x="20" y="20" width="100" height="60"
+              fill="blue" />
+
+        <!-- Circle -->
+        <circle cx="180" cy="50" r="40"
+                fill="red" />
+
+        <!-- Line -->
+        <line x1="20" y1="120" x2="250" y2="120"
+              stroke="black" stroke-width="3" />
+
+        <!-- Ellipse -->
+        <ellipse cx="100" cy="200" rx="70" ry="40"
+                 fill="green" />
+
+        <!-- Text -->
+        <text x="200" y="200" fill="purple"
+              font-size="25">
+            Hello SVG
+        </text>
+
+    </svg>
+    <canvas id="myCanvas"
+        width="400"
+        height="200"
+        style="border:2px solid black;">
+</canvas>
+
+<script>
+    const canvas = document.getElementById("myCanvas");
+    const ctx = canvas.getContext("2d");
+
+    ctx.fillStyle = "green";
+    ctx.fillRect(50, 50, 150, 100);
+</script>
+</body>
+</html>

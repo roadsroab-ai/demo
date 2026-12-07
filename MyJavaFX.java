@@ -3,7 +3,7 @@ import javafx.scene.Scene;
 import javafx.scene.control.Button;
 import javafx.stage.Stage;
 
-public class MyJavaFX extends Application {
+ class javafx extends Application {
 
     @Override
     public void start(Stage primaryStage) {

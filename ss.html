@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Chapter 4</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 30px;
+            background-color: #f2f2f2;
+        }
+
+        h1 {
+            color: blue;
+        }
+
+        input, button {
+            padding: 8px;
+            margin: 5px;
+        }
+
+        #result {
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 id="heading">JavaScript Practical Example</h1>
+
+    <h2>1. Variables and Data Types</h2>
+
+    <p id="data"></p>
+
+    <h2>2. Operators</h2>
+    <p id="operators"></p>
+
+    <h2>3. Conditional Statement</h2>
+    <p id="condition"></p>
+
+    <h2>4. Loop</h2>
+    <p id="loop"></p>
+
+    <h2>5. Array</h2>
+    <p id="array"></p>
+
+    <h2>6. Functions</h2>
+    <p id="function"></p>
+
+    <h2>7. Events</h2>
+
+    <button onclick="showMessage()">Click Me</button>
+
+    <p id="event"></p>
+
+    <h2>8. DOM Manipulation</h2>
+
+    <p id="demo">Old Text</p>
+
+    <button onclick="changeText()">Change Text</button>
+
+    <button onclick="changeColor()">Change Color</button>
+
+    <h2>9. Form Validation</h2>
+
+    <form onsubmit="return validateForm()">
+
+        Name:
+        <input type="text" id="name">
+
+        <br>
+
+        Age:
+        <input type="number" id="age">
+
+        <br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <p id="result"></p>
+
+    <h2>10. BOM</h2>
+
+    <button onclick="showAlert()">Alert</button>
+
+    <button onclick="showConfirm()">Confirm</button>
+
+    <button onclick="showPrompt()">Prompt</button>
+
+    <p id="bom"></p>
+
+    <h2>11. Cookies</h2>
+
+    <button onclick="createCookie()">Create Cookie</button>
+
+    <p id="cookie"></p>
+
+    <h2>12. Date</h2>
+
+    <p id="date"></p>
+
+
+<script>
+
+// 1. VARIABLES AND DATA TYPES
+
+let name = "Alemnew";
+let age = 20;
+let student = true;
+
+document.getElementById("data").innerHTML =
+    "Name: " + name +
+    "<br>Age: " + age +
+    "<br>Student: " + student;
+
+
+// 2. OPERATORS
+
+let a = 10;
+let b = 5;
+
+let sum = a + b;
+let difference = a - b;
+let multiplication = a * b;
+
+document.getElementById("operators").innerHTML =
+    "Addition: " + sum +
+    "<br>Subtraction: " + difference +
+    "<br>Multiplication: " + multiplication;
+
+
+// 3. CONDITIONAL STATEMENT
+
+if (age >= 18) {
+    document.getElementById("condition").innerHTML =
+        "Adult";
+} else {
+    document.getElementById("condition").innerHTML =
+        "Not Adult";
+}
+
+
+// 4. LOOP STATEMENT
+
+let output = "";
+
+for (let i = 1; i <= 5; i++) {
+    output += i + "<br>";
+}
+
+document.getElementById("loop").innerHTML = output;
+
+
+// 5. ARRAY
+
+let students = ["Alemnew", "Seid", "Yonas"];
+
+students.push("Meron");
+
+document.getElementById("array").innerHTML =
+    students.join("<br>");
+
+
+// 6. FUNCTION
+
+function add(x, y) {
+    return x + y;
+}
+
+document.getElementById("function").innerHTML =
+    "Addition: " + add(10, 20);
+
+
+// 7. EVENTS
+
+function showMessage() {
+    document.getElementById("event").innerHTML =
+        "Button Clicked Successfully!";
+}
+
+
+// 8. DOM MANIPULATION
+
+function changeText() {
+    document.getElementById("demo").innerHTML =
+        "Welcome to JavaScript!";
+}
+
+function changeColor() {
+    document.getElementById("demo").style.color =
+        "blue";
+}
+
+
+// 9. FORM VALIDATION
+
+function validateForm() {
+
+    let username =
+        document.getElementById("name").value;
+
+    let userage =
+        document.getElementById("age").value;
+
+    if (username == "") {
+        alert("Please enter your name");
+        return false;
+    }
+
+    if (userage == "" || Number(userage) <= 0) {
+        alert("Please enter a valid age");
+        return false;
+    }
+
+    document.getElementById("result").innerHTML =
+        "Form submitted successfully!";
+
+    return false;
+}
+
+
+// 10. BOM
+
+function showAlert() {
+    window.alert("Welcome!");
+}
+
+function showConfirm() {
+    let answer = window.confirm("Are you sure?");
+
+    document.getElementById("bom").innerHTML =
+        answer;
+}
+
+function showPrompt() {
+    let username = window.prompt("Enter your name");
+
+    document.getElementById("bom").innerHTML =
+        "Hello " + username;
+}
+
+
+// 11. COOKIES
+
+function createCookie() {
+
+    document.cookie =
+        "username=Alemnew; max-age=3600; path=/";
+
+    document.getElementById("cookie").innerHTML =
+        "Cookie created!";
+}
+
+
+// 12. DATE
+
+document.getElementById("date").innerHTML =
+    new Date();
+
+</script>
+
+</body>
+</html>
